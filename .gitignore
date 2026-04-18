@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.backup
+/tmp/
+
+# Personal wallpapers (don't commit your images)
+*.jpg
+*.jpeg
+*.png
+*.webp

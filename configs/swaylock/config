@@ -1,0 +1,36 @@
+# ─────────────────────────────────────────────
+#  hypr-lockscreen — swaylock config
+#  Place at: ~/.config/swaylock/config
+#
+#  NOTE: blur-size and blur-passes require
+#  swaylock-effects (AUR). Remove them if
+#  using plain swaylock from pacman.
+# ─────────────────────────────────────────────
+
+# Your lock screen wallpaper
+image=/home/YOUR_USERNAME/Pictures/wallpapers/your-image.jpg
+scaling=fill
+
+# Blur (swaylock-effects only)
+blur-size=7
+blur-passes=3
+
+# Colors (all in RRGGBBAA hex format)
+inside-color=00000099
+ring-color=ffffff33
+key-hl-color=ffffffcc
+text-color=ffffffff
+line-color=00000000
+separator-color=00000000
+inside-wrong-color=ff000066
+ring-wrong-color=ff0000aa
+inside-ver-color=ffffff22
+ring-ver-color=ffffffaa
+
+# Password indicator
+indicator-radius=80
+indicator-thickness=7
+font-size=20
+
+# Show how many times wrong password was entered
+show-failed-attempts
